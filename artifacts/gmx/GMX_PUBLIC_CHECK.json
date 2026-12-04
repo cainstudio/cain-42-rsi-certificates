@@ -1,0 +1,67 @@
+{
+ "checks": [
+  {
+   "check": "https://cainstudio.online page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://vicentenoriega-cain-42.static.hf.space block",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 12,
+ "failed": 0,
+ "all_pass": true
+}

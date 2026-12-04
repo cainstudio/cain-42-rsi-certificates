@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.nfc.public_check.v1",
+ "checks": 28,
+ "passed": 28,
+ "failed": 0,
+ "results": [
+  {
+   "check": "https://cainstudio.online/fdc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/fdc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "837 FORECAST_DOCKET_VERIFIED"
+  },
+  {
+   "check": "https://cainstudio.online block in top stack",
+   "ok": true,
+   "detail": "rank=0 [('fdc', '837'), ('gmy', '838'), ('vwt', '836'), ('gbd', '835'), ('gbx', '834'), ('rcp', '833')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-FDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/fdc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/fdc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "837 FORECAST_DOCKET_VERIFIED"
+  },
+  {
+   "check": "https://mcpgate.online block in top stack",
+   "ok": true,
+   "detail": "rank=0 [('fdc', '837'), ('gmy', '838'), ('vwt', '836'), ('gbd', '835'), ('gbx', '834'), ('rcp', '833')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-FDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/fdc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/fdc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "837 FORECAST_DOCKET_VERIFIED"
+  },
+  {
+   "check": "https://clawx.click block in top stack",
+   "ok": true,
+   "detail": "rank=0 [('fdc', '837'), ('gmy', '838'), ('vwt', '836'), ('gbd', '835'), ('gbx', '834'), ('rcp', '833')]"
+  },
+  {
+   "check": "https://clawx.click claim C-FDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/fdc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/fdc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

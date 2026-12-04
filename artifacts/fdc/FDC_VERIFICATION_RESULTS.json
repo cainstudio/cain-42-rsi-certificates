@@ -1,0 +1,5 @@
+{
+ "schema": "cain42.fdc.verification.v1",
+ "exit": 0,
+ "output": "OK: FDC verified \u2014 5 members re-run from clean copies, 4 supported, 1 preserved negative"
+}
